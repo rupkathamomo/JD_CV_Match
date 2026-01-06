@@ -1,0 +1,160 @@
+:root {
+    --bg: #0f172a;
+    --card: #1e293b;
+    --border: #334155;
+    --text: #e5e7eb;
+    --muted: #94a3b8;
+    --accent: #38bdf8;
+    --danger: #ef4444;
+    --success: #22c55e;
+}
+
+body {
+    margin: 0;
+    padding: 40px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Inter", Arial, sans-serif;
+}
+
+h1 {
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 20px;
+    margin-bottom: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.card h3 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+input, textarea, select {
+    width: 100%;
+    background: #020617;
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 10px;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+button {
+    background: var(--accent);
+    color: #020617;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.result-card {
+    margin-top: 30px;
+    padding: 20px;
+    background: #1e1e1e;
+    border-radius: 12px;
+    display: flex;
+    gap: 30px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.6);
+}
+
+.hidden {
+    display: none;
+}
+
+.score-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.score-bubble {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    font-size: 32px;
+    font-weight: bold;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.score-low {
+    background: #d32f2f;
+}
+
+.score-mid {
+    background: #f9a825;
+}
+
+.score-high {
+    background: #388e3c;
+}
+
+.details h3, .details h4 {
+    margin-top: 0;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill-chip {
+    padding: 6px 12px;
+    border-radius: 16px;
+    background: #b71c1c;
+    color: #fff;
+    font-size: 14px;
+}
+
+.missing-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.missing-chip {
+    background: rgba(239, 68, 68, 0.15);
+    border: 1px solid var(--danger);
+    color: var(--danger);
+    padding: 6px 10px;
+    border-radius: 999px;
+    font-size: 13px;
+}
+
+.muted {
+    color: var(--muted);
+    font-size: 13px;
+}

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Resume – JD Matcher</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Resume – Job Description Matcher</h1>
+
+    <!-- ================= Resume Upload ================= -->
+    <div class="card">
+        <h3>Upload Resume (PDF / DOCX)</h3>
+        <input type="file" id="resumeFile" accept=".pdf,.docx">
+        <button onclick="uploadResume()">Upload Resume</button>
+    </div>
+
+    <!-- ================= Add Job Description ================= -->
+    <div class="card">
+        <h3>Add Job Description</h3>
+
+        <input
+                type="text"
+                id="jdTitle"
+                placeholder="Job Title (e.g. Backend Developer)"
+        >
+
+        <textarea
+                id="jdContent"
+                rows="7"
+                placeholder="Paste the Job Description here..."
+        ></textarea>
+
+        <button onclick="addJD()">Save Job Description</button>
+    </div>
+
+    <!-- ================= Select Resume & JD ================= -->
+    <div class="card row">
+        <div>
+            <h3>Select Resume</h3>
+            <select id="resumeSelect"></select>
+        </div>
+
+        <div>
+            <h3>Select Job Description</h3>
+            <select id="jdSelect"></select>
+        </div>
+    </div>
+
+    <!-- ================= Match Button ================= -->
+    <div class="card">
+        <button onclick="runMatch()">Match Resume with JD</button>
+    </div>
+    <!-- Match Result -->
+    <div id="matchResult" class="result-card hidden">
+
+        <div class="score-container">
+            <div id="scoreBubble" class="score-bubble">0%</div>
+        </div>
+
+        <div class="details">
+            <h3>AI Match Explanation</h3>
+            <p id="aiExplanation"></p>
+
+            <h4>Missing Skills</h4>
+            <div id="missingSkills" class="skills"></div>
+        </div>
+
+    </div>
+
+
+</div>
+
+<!-- External JS -->
+<script src="app.js"></script>
+
+</body>
+</html>
